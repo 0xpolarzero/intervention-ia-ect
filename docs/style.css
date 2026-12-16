@@ -220,6 +220,20 @@ code {
   color: var(--accent);
 }
 
+.home-contact {
+  margin: 1.75rem 0 0;
+  color: var(--mute);
+  font-size: 0.9375rem;
+}
+
+.home-contact a {
+  color: var(--ink);
+}
+
+.home-contact a:hover {
+  color: var(--accent);
+}
+
 /* ---------- Content pages ---------- */
 
 .page .wrap {
@@ -560,6 +574,18 @@ code {
 
 .foot a {
   text-decoration: none;
+}
+
+.foot a.mail {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.2em;
+}
+
+.foot a.mail:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
 }
 
 /* ---------- Narrow screens ---------- */

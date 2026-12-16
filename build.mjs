@@ -36,6 +36,7 @@ const SLIDES_OUT = join(DOCS, 'slides');
 const SITE = {
   title: 'Travailler avec l’IA',
   date: '17 décembre 2026',
+  email: 'polarzero@amontlabs.com',
 };
 SITE.line = `Intervention CPGE ECT · ${SITE.date}`;
 SITE.description = `${SITE.title} — intervention CPGE ECT du ${SITE.date}. Repères pratiques, texte et bibliographie, ressources et présentation.`;
@@ -471,7 +472,7 @@ ${doc.body}
 </main>
 <footer class="foot">
 <div class="wrap">
-<p>${esc(typo(SITE.title))} · ${esc(typo(SITE.line))}</p>
+<p>${esc(typo(SITE.title))} · ${esc(typo(SITE.date))} · <a class="mail" href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a></p>
 <p><a href="#top">Haut de page<span aria-hidden="true">\u00a0↑</span></a></p>
 </div>
 </footer>`,
@@ -518,6 +519,7 @@ ${ENTRIES.map(
     `<li><a href="${e.href}"${e.external ? ' target="_blank" rel="noopener"' : ''}><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="t">${e.title}${e.external ? '<span class="ext" aria-hidden="true">\u00a0↗</span>' : ''}</span><span class="d">${typo(e.text)}</span></a></li>`,
 ).join('\n')}
 </ol>
+<p class="home-contact">Une question après la séance\u202f? <a href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a></p>
 </div>
 </main>`,
 });
