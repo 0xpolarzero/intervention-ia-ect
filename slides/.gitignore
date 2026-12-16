@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+# Remotion render cache
+.remotion/
+remotion-out/
+preview/

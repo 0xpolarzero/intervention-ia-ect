@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Repères pratiques · Travailler avec l’IA</title>
+<meta name="description" content="Repères pratiques — Travailler avec l’IA (CPGE ECT, 17 décembre 2026) : réglages, vérification, travail en prépa et candidatures.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-reperes">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="sitenav" id="top">
+<div class="wrap">
+<a class="home-link" href="index.html">Accueil</a>
+<nav aria-label="Navigation principale">
+<a href="reperes.html" aria-current="page"><span class="long">Repères</span><span class="short">Repères</span></a>
+<a href="texte.html"><span class="long">Texte et bibliographie</span><span class="short">Texte</span></a>
+<a href="ressources.html"><span class="long">Pour aller plus loin</span><span class="short">Ressources</span></a>
+<a href="slides/index.html" target="_blank" rel="noopener"><span class="long">Présentation</span><span class="short">Slides</span><span class="ext" aria-hidden="true"> ↗</span></a>
+</nav>
+</div>
+</header>
+<main id="main" class="page">
+<div class="wrap">
+<header class="page-head">
+<div class="head-row">
+<h1>Repères pratiques</h1>
+<button type="button" class="print" onclick="window.print()">Imprimer</button>
+</div>
+<p class="intro">L’essentiel à garder sous la main après l’intervention : réglages de confidentialité, offres étudiantes, méthode de vérification, travail en prépa et candidatures.</p>
+<nav class="toc" aria-label="Sommaire"><ol><li><a href="#1-reglages-et-outils"><span class="num">1</span> Réglages et outils</a></li><li><a href="#2-methode-de-travail"><span class="num">2</span> Méthode de travail</a></li><li><a href="#3-en-prepa-et-aux-concours"><span class="num">3</span> En prépa et aux concours</a></li><li><a href="#4-candidatures-et-cv"><span class="num">4</span> Candidatures et CV</a></li><li><a href="#5-reperes-de-vocabulaire"><span class="num">5</span> Repères de vocabulaire</a></li></ol></nav>
+</header>
+<article class="doc doc-reperes">
+<section class="part">
+<h2 id="1-reglages-et-outils"><span class="num">1</span> Réglages et outils</h2>
+<h3 id="confidentialite">Confidentialité</h3>
+<p>Par défaut, la plupart des comptes personnels — gratuits comme payants standard — autorisent l’éditeur à utiliser vos conversations pour entraîner ses futurs modèles. Avant de coller une information intime, une donnée médicale qui vous identifie ou un document de stage, vérifiez ce réglage. Même une fois coupé, évitez d’y mettre ce que vous ne voudriez pas voir fuiter : cela réduit l’exposition sans signifier zéro conservation sur les serveurs, et des bugs ou fuites accidentelles arrivent.</p>
+<p>Pour désactiver l’entraînement sur les principaux services (menus et conditions vérifiés en décembre 2026 ; si un intitulé a changé, fiez-vous aux pages d’aide ci-dessous) :</p>
+<ul><li><strong>ChatGPT</strong> : ouvrez <code>Paramètres</code> → <code>Gestion des données</code> (ou <code>Contrôles des données</code>) et désactivez « Améliorer le modèle pour tous ». Le <em>Chat éphémère</em> n’alimente pas l’entraînement, mais reste conservé jusqu’à 30 jours sur les serveurs d’OpenAI. Voir l’<a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">aide OpenAI</a>.</li><li><strong>Claude</strong> : passez par <code>Paramètres</code> → <code>Confidentialité</code> pour désactiver « Aider à améliorer Claude », ou ouvrez le <a href="https://claude.ai/settings/data-privacy-controls" target="_blank" rel="noopener">réglage direct</a>. Ce choix change aussi la durée de conservation : jusqu’à 5 ans si vous acceptez l’entraînement, contre 30 jours après suppression si vous le refusez, comme le précisent les <a href="https://www.anthropic.com/news/updates-to-our-consumer-terms" target="_blank" rel="noopener">conditions d’Anthropic</a>.</li><li><strong>Gemini</strong> : passez par <code>Paramètres</code> → <code>Historique Gemini</code>, ou directement dans <a href="https://myactivity.google.com/product/gemini" target="_blank" rel="noopener">Mon activité Google</a>. Google sépare désormais l’historique de l’entraînement : vérifiez bien l’interrupteur d’entraînement. Même hors historique, les échanges restent conservés jusqu’à environ deux mois, et les extraits relus par des réviseurs humains peuvent l’être jusqu’à 3 ans. Plus de détails sur l’<a href="https://support.google.com/gemini/answer/13594961" target="_blank" rel="noopener">aide Google</a>.</li><li><strong>Mistral Vibe</strong> (ex-Le Chat) : même chez un acteur européen, l’entraînement est activé par défaut sur les comptes personnels. Coupez-le depuis Profil → <code>Paramètres</code> → <code>Confidentialité</code>, ou sur mobile via <code>Paramètres</code> → <code>Compte</code> → <code>Contrôles des données et du compte</code>. Deux exceptions subsistent : les avis envoyés avec un pouce haut ou bas et les modèles expérimentaux (<em>Labs / Public Preview</em>). Parcours complet sur l’<a href="https://help.mistral.ai/" target="_blank" rel="noopener">aide Mistral</a>.</li></ul>
+<h3 id="mode-raisonnement-et-recherche-web">Mode raisonnement et recherche web</h3>
+<p>Ce sont deux leviers indépendants, souvent confondus. Activer le mode raisonnement (<em>Thinking</em>) pousse le modèle à travailler par étapes dans un brouillon interne, très utile dès qu’un problème demande de la réflexion, mais il n’interroge pas internet pour autant : il travaille uniquement avec ce qu’il a déjà. Dès qu’une question dépend d’un fait précis, récent ou normatif (chiffre, date, texte de loi, règlement de concours), assurez-vous que la recherche web est active et que les pages citées existent vraiment, ou fournissez la source vous-même.</p>
+<h3 id="offres-etudiantes-et-corpus-ferme">Offres étudiantes et corpus fermé</h3>
+<ul><li><strong>Google AI Plus</strong> offre 12 mois gratuits aux étudiants en France, à activer avant le <strong>31 décembre 2026</strong>. Il faut avoir au moins 18 ans, utiliser un compte Google personnel et non scolaire, faire valider son statut via SheerID et renseigner une carte bancaire. L’abonnement basculant ensuite en reconduction payante, posez tout de suite un rappel pour résilier avant la fin des 12 mois. En CPGE, si votre lycée n’est pas reconnu par SheerID, passez par votre inscription cumulative à l’université (adresse universitaire ou certificat de scolarité). Page officielle : <a href="https://gemini.google/fr/students" class="url" target="_blank" rel="noopener">gemini.google/fr/students</a>.</li><li><strong>Gemini Notebook</strong> (ex-NotebookLM) est gratuit et particulièrement adapté aux révisions sur <strong>corpus fermé</strong> : vous y déposez vos cours, polycopiés, PDF ou textes de loi, et chaque réponse renvoie au passage exact de vos sources, ce qui permet de vérifier d’un clic. Accès : <a href="https://notebook.google.com" class="url" target="_blank" rel="noopener">notebook.google.com</a>.</li><li><strong>Mistral Vibe Pro Étudiant</strong> revient à 5,99 € par mois pendant 12 mois au plus, avec une adresse e-mail universitaire : <a href="https://chat.mistral.ai/upgrade/student" class="url" target="_blank" rel="noopener">chat.mistral.ai/upgrade/student</a>.</li><li><strong>ChatGPT et Claude</strong> ne proposent pas de tarif étudiant individuel en France. Inutile de payer un abonnement plein tarif en prépa alors que les versions gratuites, Gemini Notebook et l’offre Google couvrent déjà l’essentiel.</li></ul>
+</section>
+<section class="part">
+<h2 id="2-methode-de-travail"><span class="num">2</span> Méthode de travail</h2>
+<div class="callout"><p>Avant d’ouvrir l’outil, sachez comment vous vérifierez la sortie : contre votre cours ou un texte de référence, en refaisant le calcul à part, ou par votre propre jugement. Sans moyen de vérifier, il ne reste que la confiance aveugle.</p></div>
+<h3 id="etape-1-guider-par-le-contenu">Étape 1 — Guider par le contenu</h3>
+<p>Inutile de commencer par une incantation du type « agis comme un expert en… » : sur une tâche factuelle ou structurée, elle ne change rien. Ce qui fait vraiment monter le niveau d’une réponse, c’est la précision de ce que vous mettez en entrée :</p>
+<ul><li>votre but exact et l’usage auquel le résultat est destiné ;</li><li>vos contraintes concrètes (format, longueur, niveau attendu, éléments à écarter) ;</li><li>vos critères de validation, c’est-à-dire à quoi vous reconnaîtrez une sortie exploitable ;</li><li>les sources précises à utiliser (cours, arrêt, texte de loi, données), en demandant de les croiser plutôt que de réciter de mémoire.</li></ul>
+<p>Si vous ne retenez qu’une habitude à cette étape, gardez <strong>l’interview inversée</strong> (<em>grill-me</em>). Avant de laisser le modèle rédiger quoi que ce soit, demandez-lui de vous poser les questions clés dont la réponse changerait vraiment sa sortie. Cet échange fait remonter vos attentes implicites avant qu’il ne parte sur une fausse piste ; il suffit ensuite de trancher et de lancer la consigne complète.</p>
+<h3 id="etape-2-reperer-les-six-signaux-d-alerte">Étape 2 — Repérer les six signaux d’alerte</h3>
+<p>Une réponse fluide ne prouve rien. Cherchez dans ce qui sort les signaux concrets qu’un maillon a lâché :</p>
+<ol><li><strong>Ton assuré (barème 0 / 0).</strong> Le modèle tranche de façon fluide et catégorique sur un fait précis, rare ou récent, sans source vérifiable. Évalué sur des barèmes où s’abstenir rapporte zéro comme une erreur, il a toujours intérêt à deviner avec aplomb plutôt que de dire qu’il ne sait pas.</li><li><strong>Accord trop facile.</strong> Il valide aussitôt votre hypothèse ou change d’avis sans résistance dès que vous demandez « tu es sûr ? ».</li><li><strong>Débordement de périmètre (<em>scope creep</em>).</strong> La réponse s’allonge, glisse vers des sujets annexes ou retouche des passages que vous n’aviez pas demandé à modifier.</li><li><strong>Mensonge de façade.</strong> Le modèle affirme « tout est vérifié » ou « tous les tests passent » alors que ses propres traces, quelques lignes plus haut, montrent le contraire.</li><li><strong>Signaux factuels et d’incohérence.</strong> Une référence citée reste introuvable, des totaux ne tombent pas justes, ou deux essais séparés se contredisent.</li><li><strong>Énormités et impasses.</strong> Une hypothèse absurde, un contresens sur une règle de cours ou une piste qui tourne en rond.</li></ol>
+<h3 id="etape-3-diagnostiquer-et-repartir-d-un-fil-vierge">Étape 3 — Diagnostiquer et repartir d’un fil vierge</h3>
+<p>Quand la réponse déraille, regardez ce que vous avez envoyé et ce qui est sorti, sans vous fier au brouillon interne affiché par le modèle, pour identifier laquelle des trois causes a lâché :</p>
+<ol><li><strong>Contexte.</strong> Une information indispensable manque, une erreur s’est glissée en entrée et sert de fausse ancre à toute la suite, ou la question est noyée dans du bruit exact mais hors sujet.</li><li><strong>Objectif.</strong> La consigne était trop floue ou vos vrais critères sont restés implicites : le modèle a optimisé ce qui se remplit le plus facilement, pas votre intention.</li><li><strong>Limites de l’outil.</strong> Vous demandez une tâche hors de son terrain sans l’outil adapté : un calcul exact de tête, un fait récent sans recherche web ou un problème au-delà de ce que le modèle sait traiter.</li></ol>
+<p>Ne vous acharnez pas à corriger en boucle dans un fil pollué, où les premières hypothèses restent là et tirent la suite vers le bas. D’après les mesures de <a href="https://arxiv.org/abs/2505.06120" target="_blank" rel="noopener">Laban et al., ICLR 2026</a>, livrer une consigne par morceaux au fil des échanges fait perdre en moyenne 39 % de performance par rapport à une consigne posée complète d’un coup. Traitez le premier essai comme un brouillon jetable pour clarifier ce qui manquait, fermez le fil et relancez votre consigne au propre dans une <strong>nouvelle conversation</strong>.</p>
+<h3 id="quand-vous-n-etes-pas-encore-expert-du-sujet">Quand vous n’êtes pas encore expert du sujet</h3>
+<p>Sans maîtrise préalable du domaine, quatre garde-fous limitent la casse :</p>
+<ul><li>Fermez le corpus sur vos propres documents (cours, polycopié, texte de loi, par exemple dans Gemini Notebook) en demandant de citer le passage exact, puis relisez ce passage.</li><li>Forcez la symétrie : ne glissez pas votre avis dans la question, présentez les faits de manière neutre et demandez ce qui pourrait invalider la thèse.</li><li>Décomposez le problème en étapes vérifiables une par une, et sortez tout calcul précis du texte brut (calculatrice, tableur ou code).</li><li>Comparez plusieurs tirages indépendants en posant la même question dans deux ou trois conversations neuves : si les réponses divergent, vous venez d’attraper une erreur aléatoire.</li></ul>
+<p>Ces garde-fous repèrent bien les incohérences, beaucoup moins les erreurs systématiques et plausibles, comme une distinction de cours oubliée ou une règle de droit déformée qui revient identique à chaque essai. Face à celles-là, aucune astuce de consigne ne suffit : seule une source fiable tranche, qu’il s’agisse de votre cours, de Légifrance ou de votre professeur.</p>
+</section>
+<section class="part">
+<h2 id="3-en-prepa-et-aux-concours"><span class="num">3</span> En prépa et aux concours</h2>
+<p>Apprendre demande de la friction : chercher, bloquer, structurer une idée, la retrouver de mémoire. Or les modèles sont entraînés pour la fluidité maximale. Leur déléguer un premier jet, un plan ou une fiche de cours donne le confort d’un texte propre tout en sautant l’effort précis qui crée la mémorisation durable. Sur un concours classant, cela vous expose aussi à des copies qui se ressemblent quand toute une promotion interroge les mêmes outils sur les mêmes sujets.</p>
+<p>Les usages qui servent vraiment en prépa gardent cet effort de votre côté et mettent l’outil autour :</p>
+<ul><li>affrontez le sujet seul d’abord : posez vos pistes, votre plan ou vos calculs <em>avant</em> d’ouvrir le chat ;</li><li>servez-vous ensuite de l’outil pour vous faire interroger (QCM, variantes d’exercices, objections ou contre-exemples) ;</li><li>réexpliquez un chapitre de mémoire avec vos propres mots, puis demandez ce qui manque, reste flou ou est faux ;</li><li>travaillez autant que possible sur corpus fermé à partir de votre cours, afin de pouvoir vérifier chaque corrigé.</li></ul>
+<p>Aux concours, les écrits de la <a href="https://www.concours-bce.com" target="_blank" rel="noopener">BCE</a> et d’<a href="https://www.ecricome.org" target="_blank" rel="noopener">Ecricome</a> restent manuscrits, en présentiel et surveillés, sans IA ni appareil connecté ; aux oraux, vous tenez votre raisonnement en direct. S’entraîner en déléguant le fond pendant deux ans vous prépare mal au jour J. En cas de fraude avérée, le règlement des concours prévoit la nullité de l’épreuve, voire de la session, et des sanctions pouvant aller jusqu’à plusieurs années d’exclusion.</p>
+</section>
+<section class="part">
+<h2 id="4-candidatures-et-cv"><span class="num">4</span> Candidatures et CV</h2>
+<p>Pour savoir ce qu’un logiciel de pré-tri récupère réellement de votre CV, faites un test en dix secondes : ouvrez votre PDF, sélectionnez tout avec <code>Ctrl+A</code> (<code>Cmd+A</code> sur Mac), copiez, puis collez dans un éditeur de texte brut comme le Bloc-notes ou TextEdit en mode texte. Ce qui sort donne une bonne idée de l’extraction automatique : si les rubriques se mélangent, si des colonnes sautent ou si des lignes disparaissent, simplifiez la mise en page. Le format le plus sûr reste un PDF en une seule colonne, à texte sélectionnable, sans texte piégé dans une image, sans tableaux imbriqués ni zones de texte flottantes.</p>
+<p>N’utilisez jamais l’astuce du texte blanc ou des instructions cachées censées orienter un filtre IA. À l’extraction en texte brut, ces lignes remontent en clair sous les yeux d’un recruteur, beaucoup d’outils les repèrent déjà, et vous vous exposez à une élimination immédiate.</p>
+<p>Dans le droit européen, l’article 22 du RGPD pose le principe du droit de ne pas faire l’objet d’une décision entièrement automatisée produisant un effet significatif : selon la <a href="https://www.cnil.fr/fr/le-recrutement" target="_blank" rel="noopener">CNIL</a>, une validation humaine de pure forme ne suffit pas. L’<em>AI Act</em>, ou <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">règlement (UE) 2024/1689</a>, classe en outre les outils de tri et d’évaluation de candidatures à haut risque dans son annexe III ; ces obligations entreront en application le 2 décembre 2027, après le report prévu par le <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">règlement (UE) 2026/1744</a>.</p>
+<p>Enfin, avec l’afflux de candidatures standardisées, l’entretien en direct devient un filtre de plus en plus décisif chez certains recruteurs : chaque ligne de votre CV doit pouvoir être expliquée et défendue à l’oral, sans béquille.</p>
+</section>
+<section class="part">
+<h2 id="5-reperes-de-vocabulaire"><span class="num">5</span> Repères de vocabulaire</h2>
+<ul><li><strong>Modèle.</strong> ChatGPT, Claude ou Gemini sont des applications ; derrière, le modèle est un gros fichier de paramètres mathématiques entraîné sur des milliards de textes pour prédire la suite la plus probable d’une phrase. Ce n’est pas une base de données où il irait consulter des fiches.</li><li><strong>Token.</strong> Une petite unité de texte (mot, fragment de mot ou ponctuation) que le modèle prédit une par une, avec une part de hasard. C’est ce qui explique qu’une même question puisse donner deux réponses différentes.</li><li><strong>Hallucination.</strong> Un fait, une référence ou une règle inventés avec un aplomb parfait, simplement parce que la tournure sonne plausible. Le modèle ne cherche pas à tromper : il optimise le vraisemblable, pas le vrai.</li><li><strong>Contexte.</strong> Tout le texte envoyé d’un bloc au modèle au moment où il répond : votre question, l’historique de la discussion et vos fichiers joints. Comme le modèle n’apprend rien pendant l’échange, c’est le seul levier que vous contrôlez directement au moment de la réponse.</li></ul>
+</section>
+</article>
+</div>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Travailler avec l’IA · Intervention CPGE ECT · 17 décembre 2026</p>
+<p><a href="#top">Haut de page<span aria-hidden="true"> ↑</span></a></p>
+</div>
+</footer>
+</body>
+</html>

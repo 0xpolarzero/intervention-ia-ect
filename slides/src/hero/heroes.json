@@ -1,0 +1,7 @@
+{
+  "H1": { "slug": "h1-tokens", "fps": 60, "frames": 216, "state": "1.1·b", "controlFrames": [12, 40, 78, 112, 150, 182, 200] },
+  "H2": { "slug": "h2-contexte", "fps": 60, "frames": 228, "state": "1.2·a", "controlFrames": [20, 60, 92, 124, 150, 186, 212] },
+  "H3": { "slug": "h3-avalanche", "fps": 60, "frames": 210, "state": "2.1·c", "controlFrames": [18, 56, 98, 136, 174, 198] },
+  "H4": { "slug": "h4-fil-vierge", "fps": 60, "frames": 228, "state": "2.3·e", "controlFrames": [24, 68, 114, 152, 186, 214] },
+  "H5": { "slug": "h5-texte-cache", "fps": 60, "frames": 168, "state": "4.4·b", "controlFrames": [16, 48, 82, 116, 146] }
+}

@@ -1,0 +1,95 @@
+/* Page shell: a pure white window holding the scaled 1920 × 1080 canvas. */
+:root {
+  --paper: #ffffff;
+  --ink: #111111;
+  --mute: #6b6b6b;
+  --rule: #c2c2c2;
+  --accent: #b4470f;
+  --tint: #f3dccd;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+body {
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+  font-weight: 500;
+  color: var(--ink);
+  font-variant-numeric: lining-nums tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* The window letterboxes in white; the canvas is centred and scaled by Stage. */
+.viewport { position: fixed; inset: 0; background: var(--paper); overflow: hidden; }
+.stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1920px;
+  height: 1080px;
+  transform-origin: 0 0;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.slide { position: absolute; inset: 0; }
+
+.title {
+  position: absolute;
+  left: 0;
+  width: 1920px;
+  text-align: center;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.032em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.title.wrap { white-space: normal; text-wrap: balance; padding: 0 140px; }
+
+/* Absolute text blocks placed by the slides (see Txt in engine/primitives). */
+.txt { position: absolute; line-height: 1.22; letter-spacing: -0.012em; white-space: nowrap; }
+.txt.wrap { white-space: normal; }
+.num { line-height: 1; letter-spacing: -0.03em; }
+.num .u { font-size: 0.6em; letter-spacing: 0; }
+
+.ink-layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; pointer-events: none; }
+
+/* No pointer during a talk: hidden in fullscreen and after a short idle time. */
+html.is-fullscreen, html.is-fullscreen *, html.cursor-idle, html.cursor-idle * { cursor: none !important; }
+
+.blackout { position: fixed; inset: 0; background: #000; z-index: 10; }
+
+/* Whisper-quiet fullscreen trigger: appears only after mouse movement when windowed, never during projection. */
+.fs-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--mute);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, color 0.15s ease, border-color 0.15s ease;
+}
+html.has-moved:not(.cursor-idle):not(.is-fullscreen) .fs-btn { opacity: 0.45; pointer-events: auto; }
+html.has-moved:not(.cursor-idle):not(.is-fullscreen) .fs-btn:hover { opacity: 0.95; color: var(--ink); border-color: var(--ink); }
+html.is-fullscreen .fs-btn { display: none; }
+
+img, video { display: block; }
