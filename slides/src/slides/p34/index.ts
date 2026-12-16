@@ -32,5 +32,5 @@ export const P34_SLIDES: SlideDef[] = [
   { key: 'S30', title: 'Certains recruteurs observent le raisonnement en direct', states: st('4.4·c', '4.4·d'), Figure: S30 },
   { key: 'S31', title: 'Les outils se rattrapent plus vite que le métier', states: st('4.5·a'), Figure: S31 },
   { key: 'S32', title: 'Votre jugement se forge aussi au contact des autres', states: st('4.5·b', '4.5·c'), Figure: S32 },
-  { key: 'S33', title: 'Ressources, quatre fiches & vos questions', states: st('Q·a'), Figure: S33 },
+  { key: 'S33', title: 'Ressources & vos questions', states: st('Q·a'), Figure: S33 },
 ];
