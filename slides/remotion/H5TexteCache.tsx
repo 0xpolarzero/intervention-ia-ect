@@ -5,7 +5,7 @@
 // white on the page comes out of its blank area and shows in copper,
 // "Texte caché"; a dotted outline marks where it sat on the CV.
 import { AbsoluteFill, interpolateColors, useCurrentFrame } from 'remotion';
-import { H5L, extractY, lineBox } from '../src/slides/p34/h5';
+import { H5L, extractY, lineBox } from '../src/hero/h5';
 import { DRAW, GLIDE, Head, Label, Stroke, Svg, mix, prog } from './kit';
 import { C, frame as frameStyle } from './theme';
 

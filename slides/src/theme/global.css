@@ -1,35 +1,75 @@
-/* Page shell: a pure white window holding the scaled 1920 × 1080 canvas. */
+/* Shared tokens ("Encre & Cuivre sur blanc pur") and 1920 × 1080 slide stage shell. */
 :root {
   --paper: #ffffff;
   --ink: #111111;
+  --body-muted: #464646;
   --mute: #6b6b6b;
+  --hair: #e2e2e2;
   --rule: #c2c2c2;
   --accent: #b4470f;
+  --pale: #faf4ef;
   --tint: #f3dccd;
+  --font: "Avenir Next", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
-html, body, #root {
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-weight: 400;
+  font-variant-numeric: lining-nums tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--tint);
+}
+
+/* Projection mode (?deck=1 or fullscreen): lock viewport and disable selection. */
+html.is-projection,
+html.is-projection body,
+html.is-projection #root {
   width: 100%;
   height: 100%;
   overflow: hidden;
   background: var(--paper);
 }
 
-body {
-  font-family: "Avenir Next", "Helvetica Neue", sans-serif;
-  font-weight: 500;
-  color: var(--ink);
-  font-variant-numeric: lining-nums tabular-nums;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: geometricPrecision;
+html.is-projection body {
   user-select: none;
   -webkit-user-select: none;
 }
 
-/* The window letterboxes in white; the canvas is centred and scaled by Stage. */
-.viewport { position: fixed; inset: 0; background: var(--paper); overflow: hidden; }
+/* Stage containers: fullscreen projection (.viewport) or embedded 16:9 box (.stage-embedded). */
+.viewport {
+  position: fixed;
+  inset: 0;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.stage-embedded {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--paper);
+  overflow: hidden;
+}
+
 .stage {
   position: absolute;
   left: 50%;
@@ -39,9 +79,25 @@ body {
   transform-origin: 0 0;
   background: var(--paper);
   overflow: hidden;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--ink);
+  font-variant-numeric: lining-nums tabular-nums;
+  text-rendering: geometricPrecision;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
-.slide { position: absolute; inset: 0; }
+.stage * {
+  margin: 0;
+  padding: 0;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+}
 
 .title {
   position: absolute;
@@ -54,42 +110,109 @@ body {
   color: var(--ink);
   white-space: nowrap;
 }
-.title.wrap { white-space: normal; text-wrap: balance; padding: 0 140px; }
+.title.wrap {
+  white-space: normal;
+  text-wrap: balance;
+  padding: 0 140px;
+}
 
 /* Absolute text blocks placed by the slides (see Txt in engine/primitives). */
-.txt { position: absolute; line-height: 1.22; letter-spacing: -0.012em; white-space: nowrap; }
-.txt.wrap { white-space: normal; }
-.num { line-height: 1; letter-spacing: -0.03em; }
-.num .u { font-size: 0.6em; letter-spacing: 0; }
+.txt {
+  position: absolute;
+  line-height: 1.22;
+  letter-spacing: -0.012em;
+  white-space: nowrap;
+}
+.txt.wrap {
+  white-space: normal;
+}
+.num {
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.num .u {
+  font-size: 0.6em;
+  letter-spacing: 0;
+}
 
-.ink-layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; pointer-events: none; }
+.ink-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: visible;
+  pointer-events: none;
+}
 
-/* No pointer during a talk: hidden in fullscreen and after a short idle time. */
-html.is-fullscreen, html.is-fullscreen *, html.cursor-idle, html.cursor-idle * { cursor: none !important; }
+/* No pointer during a talk: hidden ONLY in projection mode when fullscreen or idle. */
+html.is-projection.is-fullscreen,
+html.is-projection.is-fullscreen *,
+html.is-projection.cursor-idle,
+html.is-projection.cursor-idle * {
+  cursor: none !important;
+}
 
-.blackout { position: fixed; inset: 0; background: #000; z-index: 10; }
+.blackout {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 30;
+}
 
-/* Whisper-quiet fullscreen trigger: appears only after mouse movement when windowed, never during projection. */
-.fs-btn {
+/* Whisper-quiet projection corner triggers: appear on mouse movement, hide on idle. */
+.fs-btn,
+.exit-proj-btn {
   position: fixed;
   right: 18px;
   bottom: 18px;
-  z-index: 9;
-  width: 38px;
-  height: 38px;
-  display: grid;
-  place-items: center;
+  z-index: 25;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
   border: 1px solid var(--rule);
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.9);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.94);
   color: var(--mute);
+  font-family: var(--font);
+  font-size: 0.8125rem;
+  font-weight: 500;
   cursor: pointer;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease, color 0.15s ease, border-color 0.15s ease;
 }
-html.has-moved:not(.cursor-idle):not(.is-fullscreen) .fs-btn { opacity: 0.45; pointer-events: auto; }
-html.has-moved:not(.cursor-idle):not(.is-fullscreen) .fs-btn:hover { opacity: 0.95; color: var(--ink); border-color: var(--ink); }
-html.is-fullscreen .fs-btn { display: none; }
 
-img, video { display: block; }
+.fs-btn {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+}
+
+.exit-proj-btn {
+  height: 36px;
+  padding: 0 0.75rem;
+}
+
+html.is-projection.has-moved:not(.cursor-idle):not(.is-fullscreen) .fs-btn,
+html.is-projection.has-moved:not(.cursor-idle) .exit-proj-btn {
+  opacity: 0.65;
+  pointer-events: auto;
+}
+
+html.is-projection.has-moved:not(.cursor-idle):not(.is-fullscreen) .fs-btn:hover,
+html.is-projection.has-moved:not(.cursor-idle) .exit-proj-btn:hover {
+  opacity: 1;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+html.is-projection.is-fullscreen .fs-btn {
+  display: none;
+}
+
+img,
+video {
+  display: block;
+}

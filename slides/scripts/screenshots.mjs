@@ -31,7 +31,7 @@ page.on('request', (r) => {
 page.on('pageerror', (e) => problems.push(`page error: ${e.message}`));
 page.on('console', (m) => m.type() === 'error' && problems.push(`console: ${m.text()}`));
 
-await page.goto(`${base}/`);
+await page.goto(`${base}/?deck=1`);
 await page.waitForFunction(() => Array.isArray(window.__DECK__));
 const deck = await page.evaluate(() => window.__DECK__);
 const keyNum = (k) => parseInt(k.slice(1), 10);

@@ -132,7 +132,7 @@ export function H4FilVierge() {
       </svg>
 
       <In t={fade(46)} style={{ ...text, position: 'absolute', right: 1420, top: 340, fontSize: 34, lineHeight: 'normal', letterSpacing: 'normal', textAlign: 'right' }}>
-        1<sup style={{ fontSize: '0.6em' }}>re</sup> erreur&#8239;: fausse ancre
+        1<sup style={{ fontSize: '0.6em' }}>re</sup> erreur au début
       </In>
 
       <div style={side(160)}>

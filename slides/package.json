@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "remotion:studio": "remotion studio remotion/index.ts",
     "render:heroes": "node scripts/render-hero.mjs H1 H2",
+    "render:pdf": "node scripts/render-method-pdf.mjs",
     "verify:heroes": "node scripts/verify-hero.mjs H1 H2",
     "screenshots": "node scripts/screenshots.mjs",
     "check:offline": "node scripts/check-offline.mjs"

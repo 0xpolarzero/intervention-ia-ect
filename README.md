@@ -1,10 +1,18 @@
 # intervention-ia-ect
 
-Site d'accompagnement de l'intervention « Travailler avec l'IA » (CPGE ECT, 17 décembre 2026).
+Site d’accompagnement de l’intervention « Travailler avec l’IA » (CPGE ECT, 17 décembre 2026) : présentation synchronisée avec le texte et la bibliographie, méthode de travail (avec version PDF) et sélection de ressources.
 
-- `content/` : textes du site en Markdown (`reperes.md`, `texte.md`, `selection.md`).
-- `slides/` : sources de la présentation (React, Vite, Remotion).
-- `docs/` : site statique généré, publiable tel quel (GitHub Pages, dossier `/docs`).
+- `slides/` : sources de l’application (React, Vite, Remotion) et contenus (`src/data/`).
+- `docs/` : site statique généré, publié directement sur GitHub Pages (dossier `/docs`).
 
-Site : `node build.mjs` (Node 18+, sans dépendance ; `docs/style.css` s'édite à la main).
-Slides : `cd slides && npm install && npm run build` (met à jour `docs/slides/` automatiquement).
+## Build
+
+```sh
+cd slides && npm install && npm run build
+```
+
+Pour regénérer `public/methode.pdf` après une modification de `slides/src/data/method.ts` :
+
+```sh
+cd slides && npm run render:pdf && npm run build
+```
