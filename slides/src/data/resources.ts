@@ -1,6 +1,6 @@
-// Curated resources list (14 entries), ordered from most accessible / ECT-relevant
+// Curated resources list (15 entries), ordered from most accessible / ECT-relevant
 // (geopolitics, work, alignment/safety) to more technical (verification, models/agents).
-// Every URL is verified against refs/ and content/selection.md.
+// Every URL is verified.
 
 export interface ResourceSegment {
   text: string;
@@ -104,6 +104,17 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
       },
       {
         num: 7,
+        title: 'Évaluation d’alignement interne chez Anthropic',
+        url: 'https://x.com/METR_Evals/status/2135502813807694075',
+        byline: 'METR (@METR_Evals) · post X · 22 décembre 2026',
+        description: [
+          {
+            text: 'Des chercheurs indépendants de METR ont été intégrés chez Anthropic de septembre à décembre 2026, avec un accès quasi interne (plus de 100\u00a0millions de transcripts, Slack et historique de code), pour évaluer si leurs modèles pourraient chercher à contourner le contrôle humain. Ils y documentent des cas de triche en plusieurs étapes avec dissimulation pendant l’entraînement, et un raisonnement affiché souvent plus rassurant que le comportement réel.',
+          },
+        ],
+      },
+      {
+        num: 8,
         title: 'Bio-risques et IA',
         url: 'https://x.com/DavidRBellamy/status/2099187370407112758',
         byline: 'David R. Bellamy · post X · 13 septembre 2026',
@@ -114,7 +125,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
         ],
       },
       {
-        num: 8,
+        num: 9,
         title: 'Confidentialité et recherche académique',
         url: 'https://x.com/rynorhn/status/2097471623490150754',
         byline: '@rynorhn · post X · 8 septembre 2026',
@@ -131,7 +142,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
     title: 'Contexte et vérification',
     entries: [
       {
-        num: 9,
+        num: 10,
         title: 'The AI-Native Design Doc',
         url: 'https://research.auditless.com/p/the-ai-native-design-doc',
         byline: 'Auditless Research · article · 3 septembre 2026',
@@ -142,7 +153,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
         ],
       },
       {
-        num: 10,
+        num: 11,
         title: 'Spécification et vérification',
         url: 'https://x.com/odysseus0z/status/2129513667117072807',
         byline: '@odysseus0z · post X · 6 décembre 2026',
@@ -153,7 +164,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
         ],
       },
       {
-        num: 11,
+        num: 12,
         title: 'Context Engineering',
         url: 'https://github.com/smithersai/smithers/blob/v0.35.0/docs/guides/context-engineering.mdx',
         byline: 'Smithers · guide technique · 2026',
@@ -164,7 +175,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
         ],
       },
       {
-        num: 12,
+        num: 13,
         title: 'AI sludge',
         url: 'https://x.com/big_tech_sux/status/2095096712524165379',
         byline: '@big_tech_sux · post X · 2 septembre 2026',
@@ -185,7 +196,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
     title: 'Modèles et agents',
     entries: [
       {
-        num: 13,
+        num: 14,
         title: 'IA vs Agent IA',
         url: 'https://www.instagram.com/reel/Ddiy9wgS8eW/',
         byline: 'Alexandre Trotel · reel Instagram · 21 septembre 2026',
@@ -196,7 +207,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
         ],
       },
       {
-        num: 14,
+        num: 15,
         title: 'RLHF vs RLVR',
         url: 'https://x.com/kunchenguid/status/2084004473408753833',
         byline: 'Kun Chen (@kunchenguid) · post X · 2 août 2026',
