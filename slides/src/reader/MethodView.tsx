@@ -129,6 +129,9 @@ export function MethodView() {
                 <p>
                   <strong>{step4.resetLead}</strong> {step4.resetBody}
                 </p>
+                <p className="method-reset-warn">
+                  <strong>{step4.resetWarnLead}</strong> {step4.resetWarnBody}
+                </p>
               </div>
             </div>
           </section>

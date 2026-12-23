@@ -361,6 +361,10 @@ const html = `<!doctype html>
     line-height: 1.42;
   }
 
+  .reset p + p {
+    margin-top: 1.5mm;
+  }
+
   .reset strong {
     font-weight: 600;
     color: var(--ink);
@@ -503,7 +507,8 @@ const html = `<!doctype html>
               .join('')}
           </div>
           <div class="reset">
-            <strong>${esc(step4.resetLead)}</strong> ${esc(step4.resetBody)}
+            <p><strong>${esc(step4.resetLead)}</strong> ${esc(step4.resetBody)}</p>
+            <p><strong>${esc(step4.resetWarnLead)}</strong> ${esc(step4.resetWarnBody)}</p>
           </div>
         </div>
       </section>

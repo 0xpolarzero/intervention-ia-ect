@@ -1022,6 +1022,10 @@
   line-height: 1.58;
 }
 
+.doc-callout .method-reset-warn {
+  margin-top: 0.55rem;
+}
+
 /* ---------- Resources list ---------- */
 
 .res-theme {

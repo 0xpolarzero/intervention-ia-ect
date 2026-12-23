@@ -83,12 +83,12 @@ export const METHOD_CONTENT = {
       {
         cue: 'Il valide tout de suite votre hypothèse, ou change d’avis au premier «\u00a0tu es sûr\u202f?\u00a0»',
         action:
-          'Ne tranchez pas sur cette réponse. Reposez la question de façon neutre dans une nouvelle conversation en demandant les arguments contraires.',
+          'Ne tranchez pas sur cette réponse. Reposez la question de façon neutre dans une nouvelle conversation (en précisant de ne pas consulter vos échanges précédents) et demandez les arguments contraires.',
       },
       {
         cue: 'Il annonce «\u00a0tout est vérifié\u00a0» ou «\u00a0les références sont confirmées\u00a0»',
         action:
-          'Ignorez la phrase. C’est une formule de clôture apprise à l’entraînement, pas une preuve\u00a0: ouvrez le lien ou relisez le passage cité vous-même.',
+          'Ignorez la phrase. C’est une formule de clôture apprise à l’entraînement, pas une preuve\u00a0: demandez-lui au minimum de citer les passages exacts avec les liens, et ouvrez-les sur les points vraiment importants.',
       },
       {
         cue: 'La réponse s’allonge, part sur des sujets annexes ou retouche des passages non demandés',
@@ -134,6 +134,9 @@ export const METHOD_CONTENT = {
     resetLead: 'Pour repartir propre\u00a0:',
     resetBody:
       'traitez le premier fil comme un brouillon jetable. Avant de le fermer, demandez «\u00a0réécris mon prompt de départ en intégrant tout ce qu’on vient de clarifier\u00a0», ajustez-le et lancez-le dans une conversation neuve.',
+    resetWarnLead: 'Attention\u00a0:',
+    resetWarnBody:
+      'beaucoup d’applications (comme ChatGPT) autorisent désormais par défaut le modèle à consulter vos autres conversations. Pour un contexte vraiment vierge, utilisez un chat temporaire ou précisez-lui de ne pas tenir compte de vos échanges précédents.',
   },
 
   limitTitle: 'Ce que cette méthode n’attrape pas.',
