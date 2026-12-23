@@ -64,7 +64,7 @@ export const METHOD_CONTENT = {
       },
       {
         lead: 'Découpez et vérifiez qu’il ne répond pas de mémoire.',
-        body: 'Sur une tâche complexe, avancez étape par étape plutôt que de tout demander d’un bloc. Sur un fait précis ou récent (date, chiffre, arrêt, texte de loi), ne vous contentez pas d’une réponse générée de mémoire\u00a0: assurez-vous qu’il est allé chercher des sources que vous pouvez ouvrir, ou pointez-le directement vers celles à croiser.',
+        body: 'Sur une tâche complexe, découpez le travail en étapes distinctes (par exemple dans des conversations séparées) plutôt que de tout demander d’un bloc. Sur un fait précis ou récent (date, chiffre, arrêt, texte de loi), ne vous contentez pas d’une réponse générée de mémoire\u00a0: assurez-vous qu’il est allé chercher des sources que vous pouvez ouvrir, ou pointez-le directement vers celles à croiser.',
       },
     ] satisfies MethodPromptMove[],
   },
