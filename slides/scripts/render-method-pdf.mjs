@@ -79,7 +79,7 @@ const html = `<!doctype html>
   }
 
   .page-2 {
-    padding: 13mm 16mm 12mm;
+    padding: 12mm 16mm 11mm;
   }
 
   .page:last-child {
@@ -168,7 +168,7 @@ const html = `<!doctype html>
   }
 
   .page-2 .step {
-    padding: 3.4mm 0 4.2mm;
+    padding: 3.1mm 0 3.8mm;
   }
 
   .page-2 .step:last-child {
@@ -325,7 +325,7 @@ const html = `<!doctype html>
     display: grid;
     grid-template-columns: 40fr 60fr;
     gap: 5mm;
-    padding: 2.05mm 0;
+    padding: 1.9mm 0;
     border-bottom: 0.5pt solid var(--hair);
     align-items: baseline;
     font-size: 8.55pt;

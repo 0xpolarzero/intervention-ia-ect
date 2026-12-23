@@ -93,7 +93,7 @@ export const METHOD_CONTENT = {
       {
         cue: 'La réponse s’allonge, part sur des sujets annexes ou retouche des passages non demandés',
         action:
-          'Ne triez pas dans un pavé de deux pages. Le cadre était trop large\u00a0: coupez et précisez explicitement ce que vous ne voulez pas.',
+          'Inutile d’essayer de trier le bon du hors sujet dans une réponse qui déborde\u00a0: arrêtez le fil et relancez dans une nouvelle conversation en précisant ce que vous ne voulez pas (étape\u00a004).',
       },
       {
         cue: 'Vous manquez encore de recul pour juger le fond',
