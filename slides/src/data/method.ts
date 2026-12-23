@@ -128,7 +128,7 @@ export const METHOD_CONTENT = {
         cue: 'Source inventée, fait récent raté ou blocage sur le fond',
         note: 'réponse de mémoire ou limite du modèle',
         action:
-          'Reformuler le prompt ne suffit pas\u00a0: donnez-lui directement la source, activez la recherche web, ou testez la même demande sur un autre service (ChatGPT, Claude, Gemini) ou en mode raisonnement.',
+          'Reformuler le prompt ne suffit pas\u00a0: donnez-lui directement la source, activez la recherche web, ou relancez avec un raisonnement plus élevé (par exemple Élevé, Étendu ou Max selon l’application) ou sur un autre service (ChatGPT, Claude, Gemini).',
       },
     ] satisfies MethodActionRow[],
     resetLead: 'Pour repartir propre\u00a0:',
