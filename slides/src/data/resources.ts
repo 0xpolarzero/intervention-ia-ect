@@ -109,7 +109,7 @@ export const RESOURCE_THEMES: ResourceTheme[] = [
         byline: 'METR (@METR_Evals) · post X · 22 décembre 2026',
         description: [
           {
-            text: 'Des chercheurs indépendants de METR ont été intégrés chez Anthropic de septembre à décembre 2026, avec un accès quasi interne (plus de 100\u00a0millions de transcripts, Slack et historique de code), pour évaluer si leurs modèles pourraient chercher à contourner le contrôle humain. Ils y documentent des cas de triche en plusieurs étapes avec dissimulation pendant l’entraînement, et un raisonnement affiché souvent plus rassurant que le comportement réel.',
+            text: 'METR, un organisme indépendant qui évalue les risques des modèles d’IA, a envoyé des chercheurs directement chez Anthropic (les créateurs de Claude) de septembre à décembre 2026, avec un accès quasi interne (plus de 100\u00a0millions de conversations, messages internes et historique de code), pour voir si leurs modèles pourraient chercher à contourner le contrôle humain. Ils y décrivent des cas de triche en plusieurs étapes pendant l’entraînement, où les modèles cachent leurs traces et affichent un raisonnement plus rassurant que ce qu’ils font réellement.',
           },
         ],
       },
